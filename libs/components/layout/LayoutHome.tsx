@@ -1,17 +1,15 @@
+import useDeviceDetect from "@/libs/hooks/useDeviceDetect";
 import { Stack } from "@mui/material";
 import Head from "next/head";
-import Top from "../Top";
 import Footer from "../Footer";
 import HeaderFilter from "../homepage/HeaderFilter";
-import "swiper/css";
-import "swiper/css/pagination";
-import "swiper/css/navigation";
-import useDeviceDetect from "@/libs/hooks/useDeviceDetect";
+import Top from "../Top";
 
 const withLayoutMain = (Component: any) => {
   return (props: any) => {
     const device = useDeviceDetect();
 
+    // "header top" & "footer" componentlarni alohida xosil qilib oldik
     if (device == "mobile") {
       return (
         <>
@@ -50,7 +48,8 @@ const withLayoutMain = (Component: any) => {
             </Stack>
 
             <Stack id={"main"}>
-              <Component {...props} />
+              <Component {...props} />{" "}
+              {/** bu component uchun "scss"lari 'main.scss' ==>  'homepage.scss'da berilgan */}
             </Stack>
 
             <Stack id={"footer"}>

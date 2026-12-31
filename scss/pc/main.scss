@@ -1,10 +1,12 @@
+// PC VERSION uchun hamma kerakli "SCSS"lar shuyerda jamlanadi
+
 /** IMPORTS **/
 @import "/scss/variables.scss";
-
 @import "/scss/pc/homepage/homepage.scss";
 @import "/scss/pc/property/property.scss";
 @import "/scss/pc/property/detail.scss";
 
+// "Layout" uchun xizmat qiladigan "SCSS"lar
 #pc-wrap {
   #top {
     .navbar {
@@ -96,6 +98,7 @@
     background-image: url("/img/banner/header1.svg");
     background-size: cover;
     .container {
+      // + app.scss => container style
       position: relative;
       margin-top: 20px;
       flex-direction: column;

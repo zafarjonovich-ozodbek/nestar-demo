@@ -1,8 +1,10 @@
 /** IMPORTS **/
-@import "variables.scss";
-@import "reset.scss";
+@import "variables.scss"; // 1) kerakli files ni import qildik, endi u app.scss da ishllaydi
+@import "reset.scss"; // 1) kerakli files ni import qildik, endi u app.scss da ishllaydi
 
 /** VERSION: PC **/
+
+// "pc-wrap" nomini "Layout"larda kiritkanmiz,
 #pc-wrap {
   width: 100%;
   height: 100%;

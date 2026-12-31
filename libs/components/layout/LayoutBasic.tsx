@@ -1,8 +1,8 @@
+import useDeviceDetect from "@/libs/hooks/useDeviceDetect";
 import { Stack } from "@mui/material";
 import Head from "next/head";
-import Top from "../Top";
 import Footer from "../Footer";
-import useDeviceDetect from "@/libs/hooks/useDeviceDetect";
+import Top from "../Top";
 
 const withLayoutBasic = (Component: any) => {
   return (props: any) => {
@@ -55,7 +55,8 @@ const withLayoutBasic = (Component: any) => {
             </Stack>
 
             <Stack id={"main"}>
-              <Component {...props} />
+              <Component {...props} />{" "}
+              {/** bu component uchun "scss"lari 'main.scss' ==>  'property.scss'da berilgan */}
             </Stack>
 
             <Stack id={"footer"}>
