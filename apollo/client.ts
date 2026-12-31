@@ -12,3 +12,9 @@ const client = new ApolloClient({
 });
 
 export default client;
+
+/*************************************************************************
+ *                                                                        *
+ *    CONNECATION: Backend serverga connectionnni amalga oshiryapmiz      *
+ *                                                                        *
+ *************************************************************************/

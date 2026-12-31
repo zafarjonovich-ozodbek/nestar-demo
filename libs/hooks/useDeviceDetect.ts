@@ -7,7 +7,7 @@ const useDeviceDetect = (): string => {
     const userAgent = navigator.userAgent;
     const isMobile =
       /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(
-        userAgent
+        userAgent,
       );
     setDevice(isMobile ? "mobile" : "desktop");
   }, [device]);
@@ -16,3 +16,9 @@ const useDeviceDetect = (): string => {
 };
 
 export default useDeviceDetect;
+
+/*************************************************************************
+ *                                                                        *
+ *    DEVICE: Mobile vs PC mantiqlari uhcun "Hook"dan foydalaniladi       *
+ *                                                                        *
+ *************************************************************************/
